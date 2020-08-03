@@ -10,8 +10,8 @@ https://us02web.zoom.us/j/82879910636
 TBD
 
 ## Agenda
-* 4pm-4:30pm : Overview, Implementation, Status (Yiannis Yiakoumis, Selfie Networks)[slides]
-* 4:30pm-4:40pm : Regulatory Perspective (Frode Sorensen, Nkom)[slides]
+* 4pm-4:30pm : Overview, Implementation, Status (Yiannis Yiakoumis, Selfie Networks)[[slides](https://drive.google.com/file/d/1hpI12QkrVV9FxWwLR_ZbMXvFsDLud6Jh/view?usp=sharing)]
+* 4:30pm-4:40pm : Regulatory Perspective (Frode Sorensen, Nkom)[[slides](https://drive.google.com/file/d/1X9a3XGrL-g3jqtI1dW3UIJ2MMOfc2EAM/view?usp=sharing)]
 * 4:40pm-5pm : Discussion and Next Steps (Everyone)
 ## Minutes
 ### IETF 108 Network Tokens Side Meeting - Notes
