@@ -7,7 +7,7 @@ Thursday, July 30, 4pm-5pm UTC
 https://us02web.zoom.us/j/82879910636
 
 ## Video Recording
-TBD
+https://www.youtube.com/watch?v=2Lu5px8o7-8
 
 ## Agenda
 * 4pm-4:30pm : Overview, Implementation, Status (Yiannis Yiakoumis, Selfie Networks)[[slides](https://drive.google.com/file/d/1hpI12QkrVV9FxWwLR_ZbMXvFsDLud6Jh/view?usp=sharing)]
