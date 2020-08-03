@@ -6,7 +6,7 @@ Thursday, July 30, 4pm-5pm UTC
 ## Zoom Link
 https://us02web.zoom.us/j/82879910636
 
-## Video
+## Video Recording
 TBD
 
 ## Agenda
